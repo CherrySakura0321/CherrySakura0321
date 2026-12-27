@@ -80,10 +80,6 @@
 <g clip-path="url(#banner-frame)" aria-hidden="true">
   <rect width="800" height="252" fill="url(#paper)"/>
   <ellipse class="wash" cx="727" cy="114" rx="277" ry="205" fill="url(#wash)"/>
-  <path d="M688 0h112v60L639 252H477Z" fill="var(--violet)" opacity=".09"/>
-  <path d="M750 0h50v104L676 252h-34Z" fill="var(--accent)" opacity=".13"/>
-  <path d="M722 12l-54 64m102-39-36 43m-45 97-53 63m-34-36-28 33"
-        fill="none" stroke="var(--violet)" stroke-width="2" stroke-linecap="round" opacity=".3"/>
   <g class="beam">
     <path d="M-232 0H8l-211 252h-240Z" fill="url(#light)"/>
     <path d="M-58 5l-202 242M-35 14l-69 82" fill="none" stroke="var(--glint)"
